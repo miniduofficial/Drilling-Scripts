@@ -4,13 +4,13 @@ FILES = "abcdefgh"
 RANKS = "12345678"
 
 
-def get_random_square() -> str:
+def get_random_square():
     file_char = random.choice(FILES)
     rank_char = random.choice(RANKS)
     return file_char + rank_char
 
 
-def square_colour(square: str) -> str:
+def square_colour(square: str):
     """
     Returns:
         'B' for black
@@ -28,7 +28,7 @@ def square_colour(square: str) -> str:
     return "W"
 
 
-def ask_try_again() -> bool:
+def ask_try_again():
     while True:
         choice = input("Try again? (Y/N): ").strip().upper()
         if choice in ("Y", "N"):
